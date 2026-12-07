@@ -12,7 +12,7 @@ var pages = [];
 
 function walk(dir) {
   fs.readdirSync(dir, { withFileTypes: true }).forEach(function (entry) {
-    if (entry.name === ".git" || entry.name === "node_modules") return;
+    if (entry.name === ".git" || entry.name === "node_modules" || entry.name === "flock-on-a-quarter") return;
     var full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full);
     else if (entry.name.endsWith(".html")) {
