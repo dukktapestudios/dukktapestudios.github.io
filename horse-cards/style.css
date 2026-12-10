@@ -815,3 +815,29 @@ footer {
 .printed-card { background: #000; }
 .printed-card img { object-fit: contain; }
 .printed-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+.hc-donate {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  z-index: 30;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  border: 1px solid #1a120c;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--ink);
+  font-family: Palatino, "Palatino Linotype", Georgia, serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.hc-donate:hover { background: #efb671; color: var(--ink); }
+.hc-donate:focus-visible {
+  outline: 3px solid #f7f4ee;
+  outline-offset: 2px;
+}
+/* Keep the shop logo clear of the corner button when the wrap reaches the edge. */
+.shop-page .shop-nav {
+  padding-right: max(0px, calc(96px - max(12px, (100vw - 980px) / 2)));
+}
