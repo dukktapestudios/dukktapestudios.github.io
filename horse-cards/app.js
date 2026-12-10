@@ -140,11 +140,11 @@
     var which = tierOf(card) === "chase" ? "chase" : "base";
     var specs = [
       { id: "base", label: "Base" },
-      { id: "chase", label: "Chase" }
+      { id: "chase", label: "Full Art" }
     ];
     return specs.map(function (spec) {
       var on = spec.id === which;
-      var aria = spec.id === "chase" ? "View chase version" : "View base version";
+      var aria = spec.id === "chase" ? "View full-art version" : "View base version";
       return '<button type="button" data-tier-pick="' + spec.id + '" aria-pressed="' + (on ? "true" : "false") + '" aria-label="' + aria + '">' + spec.label + "</button>";
     }).join("");
   }
@@ -164,9 +164,14 @@
     return "card " + card.rarity + " tier-" + which;
   }
 
+  // Printed 1st Edition card fronts (QPMN booster order), named by the card id.
+  function printedFace(card) {
+    return '<img alt="' + esc(card.name) + ' card" src="printed/' + card.id + '.jpg?v=20261210" width="750" height="1022">';
+  }
+
   function chaseFace(card) {
     var item = chaseOf(card);
-    return '<img alt="' + esc(card.name) + ' full-art chase card" src="chase/' + item.file + '?v=2026110210" width="750" height="1050">';
+    return '<img alt="' + esc(card.name) + ' full-art card" src="chase/' + item.file + '?v=20261210" width="750" height="1050">';
   }
 
   function paintSlot(slot, card) {
@@ -176,8 +181,8 @@
       btn.className = "chase-card";
       btn.innerHTML = chaseFace(card);
     } else {
-      btn.className = cardClass(card, "base");
-      btn.innerHTML = face(card);
+      btn.className = "chase-card printed-card";
+      btn.innerHTML = printedFace(card);
     }
     slot.querySelector(".tier-switch").innerHTML = switcher(card);
   }
@@ -246,15 +251,15 @@
     var which = tierOf(card);
     zoomBody.setAttribute("data-id", card.id);
     var art = which === "chase" && chaseOf(card)
-      ? '<div class="card-scale"><img class="chase-zoom" alt="' + esc(card.name) + ' full-art chase card" src="chase/' + chaseOf(card).file + '?v=2026110210" width="750" height="1050"></div>'
-      : '<div class="card-scale"><div class="' + cardClass(card, "base") + '">' + face(card) + "</div></div>";
+      ? '<div class="card-scale"><img class="chase-zoom" alt="' + esc(card.name) + ' full-art card" src="chase/' + chaseOf(card).file + '?v=20261210" width="750" height="1050"></div>'
+      : '<div class="card-scale"><div class="chase-card printed-card">' + printedFace(card) + "</div></div>";
     zoomBody.innerHTML = art + '<div class="tier-switch" role="group" aria-label="Versions of ' + esc(card.name) + '">' + switcher(card) + "</div>";
   }
 
   function openChase(item, opener) {
     lastFocus = opener;
     zoomBody.removeAttribute("data-id");
-    zoomBody.innerHTML = '<div class="card-scale"><img class="chase-zoom" alt="' + esc(item.name) + ' chase card" src="chase/' + item.file + '?v=2026110202" width="750" height="1050"></div>';
+    zoomBody.innerHTML = '<div class="card-scale"><img class="chase-zoom" alt="' + esc(item.name) + ' full-art card" src="chase/' + item.file + '?v=20261210" width="750" height="1050"></div>';
     if (typeof zoom.showModal === "function") zoom.showModal();
     document.getElementById("zoom-close").focus();
   }

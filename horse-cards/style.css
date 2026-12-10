@@ -810,3 +810,8 @@ footer {
   }
   .fact { -webkit-line-clamp: 4; font-weight: 700; font-style: italic; }
 }
+
+/* Printed card fronts keep their full shape (no cropping of the black border). */
+.printed-card { background: #000; }
+.printed-card img { object-fit: contain; }
+.printed-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }

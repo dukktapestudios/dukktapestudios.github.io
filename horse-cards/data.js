@@ -190,7 +190,7 @@
     ["manipuri", "Manipuri Pony", "Breed", "Common", "Manipur, India", "A pony of Manipur, long used for polo.", 7, 7, 8, "bay"],
     ["riverton", "Riverton", "Personal", "Legendary", "Home", "He's just a baby. A 2,000 lb baby.", 5, 7, 10, "gray"],
 
-    ["id-appaloosa-color", "Appaloosa (Color)", "Colors & Breeds", "Common", "", "A spotted coat with mottled skin, white sclera around the eye and striped hooves.", 5, 5, 5, "spotted"],
+    ["id-appaloosa-color", "Appaloosa", "Colors & Breeds", "Common", "", "A spotted coat with mottled skin, white sclera around the eye and striped hooves.", 5, 5, 5, "spotted"],
     ["id-bay", "Bay", "Colors & Breeds", "Common", "", "Brown or reddish-brown body with black points: black mane, tail and lower legs.", 5, 5, 5, "bay"],
     ["id-black", "Black", "Colors & Breeds", "Common", "", "Solid black all over, including the muzzle and flanks, with no reddish or brown areas.", 5, 5, 5, "black"],
     ["id-buckskin", "Buckskin", "Colors & Breeds", "Common", "", "A tan or gold body with black points: black mane, tail and lower legs.", 5, 5, 5, "buckskin"],
@@ -201,7 +201,7 @@
     ["id-pinto", "Paint/Pinto", "Colors & Breeds", "Common", "", "Large patches of white and another color spread across the body.", 5, 5, 5, "spotted"],
     ["id-roan", "Roan", "Colors & Breeds", "Common", "", "White hairs evenly mixed through a colored body, while the head and legs stay solid and dark.", 5, 5, 5, "roan"],
     ["id-american-paint", "American Paint Horse", "Colors & Breeds", "Common", "", "A stock-horse build with pinto patches. Registered horses need Paint, Quarter Horse or Thoroughbred bloodlines.", 5, 5, 5, "spotted"],
-    ["id-appaloosa-breed", "Appaloosa (Breed)", "Colors & Breeds", "Common", "", "A sturdy breed developed by the Nez Perce people, known for its spotted coats and striped hooves.", 5, 5, 5, "spotted"],
+    ["id-appaloosa-breed", "Appaloosa", "Colors & Breeds", "Common", "", "A sturdy breed developed by the Nez Perce people, known for its spotted coats and striped hooves.", 5, 5, 5, "spotted"],
     ["id-arabian", "Arabian", "Colors & Breeds", "Common", "", "A dished face, large eyes, an arched neck and a tail carried high.", 5, 5, 5, "bay"],
     ["id-clydesdale", "Clydesdale", "Colors & Breeds", "Common", "", "A huge draft horse, often bay, with white markings and long white feathering on the legs.", 5, 5, 5, "bay"],
     ["id-friesian", "Friesian", "Colors & Breeds", "Common", "", "Jet black, with a long, thick, wavy mane and tail and feathered lower legs.", 5, 5, 5, "black"],
