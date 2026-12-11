@@ -112,13 +112,9 @@ button[aria-pressed="true"] { background: #fffaf0; }
   width: 46%;
   z-index: 5;
   transform: rotate(-5deg);
-  aspect-ratio: 2.5 / 3.5;
-  border-radius: 12px;
+  aspect-ratio: 747 / 1041;
+  border-radius: 4.5%;
   overflow: hidden;
-  box-shadow:
-    0 0 0 1px rgba(212, 184, 120, .4),
-    0 0 18px rgba(196, 158, 74, .22),
-    0 16px 28px rgba(0, 0, 0, .35);
 }
 @media (max-width: 859px) {
   .lie-arab { display: none; }
@@ -135,7 +131,8 @@ button[aria-pressed="true"] { background: #fffaf0; }
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 4.5%;
 }
 /* Printed foil: a pale silver sheen with a faint rainbow fringe.
    Stops above the gold name so that title stays metallic gold. */
@@ -354,7 +351,7 @@ button[aria-pressed="true"] { background: #fffaf0; }
 .card-scale {
   container-type: inline-size;
   width: 100%;
-  aspect-ratio: 2.5 / 3.5;
+  aspect-ratio: 747 / 1041;
   position: relative;
 }
 .shoes {
@@ -393,14 +390,15 @@ button[aria-pressed="true"] { background: #fffaf0; }
   padding: 0;
   min-height: 0;
   border: 0;
-  border-radius: 8px;
-  background: #1a120c;
+  border-radius: 4.5%;
+  background: transparent;
   overflow: hidden;
 }
 .chase-card img, #zoom-body .chase-zoom {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 4.5%;
   display: block;
 }
 #zoom-body .chase-zoom { position: absolute; inset: 0; }
@@ -811,10 +809,14 @@ footer {
   .fact { -webkit-line-clamp: 4; font-weight: 700; font-style: italic; }
 }
 
-/* Printed card fronts keep their full shape (no cropping of the black border). */
-.printed-card { background: #000; }
-.printed-card img { object-fit: contain; }
-.printed-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+/* Printed fronts fill the card. The image's own edge is the only border. */
+.printed-card { background: transparent; }
+.printed-card img,
+.printed-hero img {
+  object-fit: contain;
+  border-radius: 4.5%;
+}
+.printed-hero img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .hc-donate {
   position: fixed;
   top: 8px;

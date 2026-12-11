@@ -166,12 +166,12 @@
 
   // Printed 1st Edition card fronts (QPMN booster order), named by the card id.
   function printedFace(card) {
-    return '<img alt="' + esc(card.name) + ' card" src="printed/' + card.id + '.jpg?v=20261210" width="750" height="1022">';
+    return '<img alt="' + esc(card.name) + ' card" src="printed/' + card.id + '.jpg?v=20261210b" width="747" height="1041">';
   }
 
   function chaseFace(card) {
     var item = chaseOf(card);
-    return '<img alt="' + esc(card.name) + ' full-art card" src="chase/' + item.file + '?v=20261210" width="750" height="1050">';
+    return '<img alt="' + esc(card.name) + ' full-art card" src="chase/' + item.file + '?v=20261210b" width="747" height="1041">';
   }
 
   function paintSlot(slot, card) {
@@ -251,7 +251,7 @@
     var which = tierOf(card);
     zoomBody.setAttribute("data-id", card.id);
     var art = which === "chase" && chaseOf(card)
-      ? '<div class="card-scale"><img class="chase-zoom" alt="' + esc(card.name) + ' full-art card" src="chase/' + chaseOf(card).file + '?v=20261210" width="750" height="1050"></div>'
+      ? '<div class="card-scale"><img class="chase-zoom" alt="' + esc(card.name) + ' full-art card" src="chase/' + chaseOf(card).file + '?v=20261210b" width="747" height="1041"></div>'
       : '<div class="card-scale"><div class="chase-card printed-card">' + printedFace(card) + "</div></div>";
     zoomBody.innerHTML = art + '<div class="tier-switch" role="group" aria-label="Versions of ' + esc(card.name) + '">' + switcher(card) + "</div>";
   }
@@ -259,7 +259,7 @@
   function openChase(item, opener) {
     lastFocus = opener;
     zoomBody.removeAttribute("data-id");
-    zoomBody.innerHTML = '<div class="card-scale"><img class="chase-zoom" alt="' + esc(item.name) + ' full-art card" src="chase/' + item.file + '?v=20261210" width="750" height="1050"></div>';
+    zoomBody.innerHTML = '<div class="card-scale"><img class="chase-zoom" alt="' + esc(item.name) + ' full-art card" src="chase/' + item.file + '?v=20261210b" width="747" height="1041"></div>';
     if (typeof zoom.showModal === "function") zoom.showModal();
     document.getElementById("zoom-close").focus();
   }
